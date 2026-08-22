@@ -1,14 +1,16 @@
-# KML Merger — Plugin QGIS
+# KML Merger — Plugin QGIS (v1.1.0)
 
-Mescla múltiplos arquivos KML em um único GeoPackage (.gpkg) ou Shapefile (.shp) com cálculo automático de área geodésica em hectares.
+Mescla múltiplos arquivos KML em um único GeoPackage (.gpkg) ou Shapefile (.shp) com cálculo automático de área geodésica em hectares e suporte avançado a geometrias complexas e compostas (MultiPolygon).
 
 ## 🎯 Funcionalidades
 
 - **Processamento em paralelo**: utiliza todos os núcleos disponíveis (ThreadPoolExecutor)
-- **Suporte a ZIP**: processa arquivos KML compactados em ZIP
-- **Cálculo de área geodésica**: usa elipsoide GRS80 (EPSG:4674) para cálculo preciso em hectares
+- **Suporte a geometrias MultiPolygon**: parseia arquivos KML com múltiplos polígonos/glebas por arquivo, calculando a área total somada
+- **Contagem de Glebas (`Qtd_Glebas`)**: injeta o total de geometrias identificadas em cada feição
+- **Cálculo de área geodésica (`Area_ha`)**: usa elipsoide GRS80 (EPSG:4674) para cálculo preciso em hectares
+- **Suporte a ZIP**: processa arquivos KML compactados em ZIP diretamente
 - **Extração de atributos**: extrai propriedades do nome dos arquivos KML via regex
-- **Escolha de formato**: salva como GeoPackage (.gpkg) ou Shapefile (.shp)
+- **Escolha de formato**: salva como GeoPackage (.gpkg) recomendado, ou Shapefile (.shp)
 - **Log colorido em tempo real**: interface visual clara com progresso [X/Y]
 - **Persistência**: lembra dos campos preenchidos entre sessões (QSettings)
 - **Carregamento automático**: camada é carregada no QGIS ao concluir

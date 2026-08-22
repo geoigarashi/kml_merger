@@ -2,11 +2,11 @@
 name=KML Merger
 qgisMinimumVersion=3.16
 description=Mescla múltiplos KMLs em um único GeoPackage ou Shapefile com área geodésica calculada.
-version=1.0.0
+version=1.1.0
 author=Clayton Igarashi
 email=geoigarashi@gmail.com
-about=Plugin para mesclar arquivos KML de glebas agrícolas em um único arquivo vetorial (GPKG ou SHP), com cálculo de área geodésica em hectares (GRS80/EPSG:4674) e extração de atributos do nome dos arquivos.
-tags=kml,gleba,merge,gpkg,shapefile,vector
+about=Plugin para mesclar arquivos KML de glebas agrícolas em um único arquivo vetorial (GPKG ou SHP), com cálculo de área geodésica em hectares (GRS80/EPSG:4674), suporte avançado a geometrias MultiPolygon, contagem de glebas e extração de atributos do nome dos arquivos.
+tags=kml,gleba,merge,gpkg,shapefile,vector,multipolygon,área,geodésica
 category=Vector
 icon=icon.png
 experimental=False
